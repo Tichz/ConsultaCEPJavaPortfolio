@@ -1,0 +1,17 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/cepSearchFragment">
+
+    <fragment
+        android:id="@+id/cepSearchFragment"
+        android:name="com.exemplo.consultacepjava.presentation.ui.cep.CepSearchFragment"
+        android:label="fragment_cep_search"
+        tools:layout="@layout/fragment_cep_search" />
+    <fragment
+        android:id="@+id/savedCepsFragment"
+        android:name="com.exemplo.consultacepjava.presentation.ui.saved.SavedCepsFragment"
+        android:label="fragment_saved_ceps"
+        tools:layout="@layout/fragment_saved_ceps" />
+</navigation>
